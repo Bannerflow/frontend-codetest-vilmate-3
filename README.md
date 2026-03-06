@@ -29,12 +29,13 @@ Build a web application that uses the Pokemon API to display a list of Pokemon a
 
 You don't have to spend too much time on styling if you're limited on time. Just focus on building an application that will make even Pikachu proud.
 
-
 ## When Finished
+
 You have been invited as an outside collaborator in this repository.
 Please send the code test to us by:
-* Create a new branch in this repository
-* Create a pull request from that branch to the main branch
+
+- Create a new branch in this repository
+- Create a pull request from that branch to the main branch
 
 # Realization
 

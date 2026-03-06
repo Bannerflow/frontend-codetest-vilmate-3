@@ -1,8 +1,11 @@
 import { Outlet } from 'react-router-dom'
+import styles from './AppLayout.module.css'
 
-function AppLayout () {
+function AppLayout() {
   return (
-    <Outlet />
+    <div className={styles.container}>
+      <Outlet />
+    </div>
   )
 }
 

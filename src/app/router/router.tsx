@@ -1,5 +1,5 @@
 import { createBrowserRouter } from 'react-router-dom'
-import { AppLayout } from '@/layouts/AppLayout.tsx'
+import AppLayout from '@/layouts/AppLayout'
 import { PokemonListPage } from '@/pages/pokemon-list/PokemonListPage'
 import { PokemonPage } from '@/pages/pokemon-details/PokemonPage'
 
@@ -13,10 +13,9 @@ export const router = createBrowserRouter([
         element: <PokemonListPage />,
       },
       {
-        path: 'pokemon',
+        path: 'pokemon/:id',
         element: <PokemonPage />,
-      }
+      },
     ],
   },
-]
-)
+])
