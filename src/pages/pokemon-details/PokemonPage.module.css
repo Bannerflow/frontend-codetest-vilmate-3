@@ -1,0 +1,41 @@
+.image {
+  width: 60px;
+}
+
+.evolutionChain {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.evolution {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.evolution a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+}
+
+.evolutionItem a:hover {
+  transform: scale(1.05);
+}
+
+.current {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  border: 2px solid black;
+  padding: 6px;
+  border-radius: 8px;
+}
+
+.arrow {
+  font-size: 24px;
+  opacity: 0.6;
+}
